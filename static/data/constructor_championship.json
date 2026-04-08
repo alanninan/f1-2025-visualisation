@@ -1,0 +1,1682 @@
+[
+  {
+    "round": 1,
+    "team": "McLaren",
+    "points_this_round": 27.0,
+    "cumulative_points": 27.0,
+    "championship_position": 1
+  },
+  {
+    "round": 1,
+    "team": "Mercedes",
+    "points_this_round": 27.0,
+    "cumulative_points": 27.0,
+    "championship_position": 2
+  },
+  {
+    "round": 1,
+    "team": "Red Bull Racing",
+    "points_this_round": 18.0,
+    "cumulative_points": 18.0,
+    "championship_position": 3
+  },
+  {
+    "round": 1,
+    "team": "Williams",
+    "points_this_round": 10.0,
+    "cumulative_points": 10.0,
+    "championship_position": 4
+  },
+  {
+    "round": 1,
+    "team": "Aston Martin",
+    "points_this_round": 8.0,
+    "cumulative_points": 8.0,
+    "championship_position": 5
+  },
+  {
+    "round": 1,
+    "team": "Kick Sauber",
+    "points_this_round": 6.0,
+    "cumulative_points": 6.0,
+    "championship_position": 6
+  },
+  {
+    "round": 1,
+    "team": "Ferrari",
+    "points_this_round": 5.0,
+    "cumulative_points": 5.0,
+    "championship_position": 7
+  },
+  {
+    "round": 1,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 0.0,
+    "championship_position": 8
+  },
+  {
+    "round": 1,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 0.0,
+    "championship_position": 9
+  },
+  {
+    "round": 1,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 0.0,
+    "championship_position": 10
+  },
+  {
+    "round": 2,
+    "team": "McLaren",
+    "points_this_round": 51.0,
+    "cumulative_points": 78.0,
+    "championship_position": 1
+  },
+  {
+    "round": 2,
+    "team": "Mercedes",
+    "points_this_round": 30.0,
+    "cumulative_points": 57.0,
+    "championship_position": 2
+  },
+  {
+    "round": 2,
+    "team": "Red Bull Racing",
+    "points_this_round": 18.0,
+    "cumulative_points": 36.0,
+    "championship_position": 3
+  },
+  {
+    "round": 2,
+    "team": "Williams",
+    "points_this_round": 7.0,
+    "cumulative_points": 17.0,
+    "championship_position": 4
+  },
+  {
+    "round": 2,
+    "team": "Ferrari",
+    "points_this_round": 12.0,
+    "cumulative_points": 17.0,
+    "championship_position": 5
+  },
+  {
+    "round": 2,
+    "team": "Haas F1 Team",
+    "points_this_round": 14.0,
+    "cumulative_points": 14.0,
+    "championship_position": 6
+  },
+  {
+    "round": 2,
+    "team": "Aston Martin",
+    "points_this_round": 2.0,
+    "cumulative_points": 10.0,
+    "championship_position": 7
+  },
+  {
+    "round": 2,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 8
+  },
+  {
+    "round": 2,
+    "team": "Racing Bulls",
+    "points_this_round": 3.0,
+    "cumulative_points": 3.0,
+    "championship_position": 9
+  },
+  {
+    "round": 2,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 0.0,
+    "championship_position": 10
+  },
+  {
+    "round": 3,
+    "team": "McLaren",
+    "points_this_round": 33.0,
+    "cumulative_points": 111.0,
+    "championship_position": 1
+  },
+  {
+    "round": 3,
+    "team": "Mercedes",
+    "points_this_round": 18.0,
+    "cumulative_points": 75.0,
+    "championship_position": 2
+  },
+  {
+    "round": 3,
+    "team": "Red Bull Racing",
+    "points_this_round": 25.0,
+    "cumulative_points": 61.0,
+    "championship_position": 3
+  },
+  {
+    "round": 3,
+    "team": "Ferrari",
+    "points_this_round": 18.0,
+    "cumulative_points": 35.0,
+    "championship_position": 4
+  },
+  {
+    "round": 3,
+    "team": "Williams",
+    "points_this_round": 2.0,
+    "cumulative_points": 19.0,
+    "championship_position": 5
+  },
+  {
+    "round": 3,
+    "team": "Haas F1 Team",
+    "points_this_round": 1.0,
+    "cumulative_points": 15.0,
+    "championship_position": 6
+  },
+  {
+    "round": 3,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 10.0,
+    "championship_position": 7
+  },
+  {
+    "round": 3,
+    "team": "Racing Bulls",
+    "points_this_round": 4.0,
+    "cumulative_points": 7.0,
+    "championship_position": 8
+  },
+  {
+    "round": 3,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 9
+  },
+  {
+    "round": 3,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 0.0,
+    "championship_position": 10
+  },
+  {
+    "round": 4,
+    "team": "McLaren",
+    "points_this_round": 40.0,
+    "cumulative_points": 151.0,
+    "championship_position": 1
+  },
+  {
+    "round": 4,
+    "team": "Mercedes",
+    "points_this_round": 18.0,
+    "cumulative_points": 93.0,
+    "championship_position": 2
+  },
+  {
+    "round": 4,
+    "team": "Red Bull Racing",
+    "points_this_round": 10.0,
+    "cumulative_points": 71.0,
+    "championship_position": 3
+  },
+  {
+    "round": 4,
+    "team": "Ferrari",
+    "points_this_round": 22.0,
+    "cumulative_points": 57.0,
+    "championship_position": 4
+  },
+  {
+    "round": 4,
+    "team": "Haas F1 Team",
+    "points_this_round": 5.0,
+    "cumulative_points": 20.0,
+    "championship_position": 5
+  },
+  {
+    "round": 4,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 19.0,
+    "championship_position": 6
+  },
+  {
+    "round": 4,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 10.0,
+    "championship_position": 7
+  },
+  {
+    "round": 4,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 7.0,
+    "championship_position": 8
+  },
+  {
+    "round": 4,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 9
+  },
+  {
+    "round": 4,
+    "team": "Alpine",
+    "points_this_round": 6.0,
+    "cumulative_points": 6.0,
+    "championship_position": 10
+  },
+  {
+    "round": 5,
+    "team": "McLaren",
+    "points_this_round": 37.0,
+    "cumulative_points": 188.0,
+    "championship_position": 1
+  },
+  {
+    "round": 5,
+    "team": "Mercedes",
+    "points_this_round": 18.0,
+    "cumulative_points": 111.0,
+    "championship_position": 2
+  },
+  {
+    "round": 5,
+    "team": "Red Bull Racing",
+    "points_this_round": 18.0,
+    "cumulative_points": 89.0,
+    "championship_position": 3
+  },
+  {
+    "round": 5,
+    "team": "Ferrari",
+    "points_this_round": 21.0,
+    "cumulative_points": 78.0,
+    "championship_position": 4
+  },
+  {
+    "round": 5,
+    "team": "Williams",
+    "points_this_round": 6.0,
+    "cumulative_points": 25.0,
+    "championship_position": 5
+  },
+  {
+    "round": 5,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 6
+  },
+  {
+    "round": 5,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 10.0,
+    "championship_position": 7
+  },
+  {
+    "round": 5,
+    "team": "Racing Bulls",
+    "points_this_round": 1.0,
+    "cumulative_points": 8.0,
+    "championship_position": 8
+  },
+  {
+    "round": 5,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 9
+  },
+  {
+    "round": 5,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 10
+  },
+  {
+    "round": 6,
+    "team": "McLaren",
+    "points_this_round": 58.0,
+    "cumulative_points": 246.0,
+    "championship_position": 1
+  },
+  {
+    "round": 6,
+    "team": "Mercedes",
+    "points_this_round": 30.0,
+    "cumulative_points": 141.0,
+    "championship_position": 2
+  },
+  {
+    "round": 6,
+    "team": "Red Bull Racing",
+    "points_this_round": 16.0,
+    "cumulative_points": 105.0,
+    "championship_position": 3
+  },
+  {
+    "round": 6,
+    "team": "Ferrari",
+    "points_this_round": 16.0,
+    "cumulative_points": 94.0,
+    "championship_position": 4
+  },
+  {
+    "round": 6,
+    "team": "Williams",
+    "points_this_round": 12.0,
+    "cumulative_points": 37.0,
+    "championship_position": 5
+  },
+  {
+    "round": 6,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 6
+  },
+  {
+    "round": 6,
+    "team": "Aston Martin",
+    "points_this_round": 4.0,
+    "cumulative_points": 14.0,
+    "championship_position": 7
+  },
+  {
+    "round": 6,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 8.0,
+    "championship_position": 8
+  },
+  {
+    "round": 6,
+    "team": "Alpine",
+    "points_this_round": 1.0,
+    "cumulative_points": 7.0,
+    "championship_position": 9
+  },
+  {
+    "round": 6,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 10
+  },
+  {
+    "round": 7,
+    "team": "McLaren",
+    "points_this_round": 33.0,
+    "cumulative_points": 279.0,
+    "championship_position": 1
+  },
+  {
+    "round": 7,
+    "team": "Mercedes",
+    "points_this_round": 6.0,
+    "cumulative_points": 147.0,
+    "championship_position": 2
+  },
+  {
+    "round": 7,
+    "team": "Red Bull Racing",
+    "points_this_round": 26.0,
+    "cumulative_points": 131.0,
+    "championship_position": 3
+  },
+  {
+    "round": 7,
+    "team": "Ferrari",
+    "points_this_round": 20.0,
+    "cumulative_points": 114.0,
+    "championship_position": 4
+  },
+  {
+    "round": 7,
+    "team": "Williams",
+    "points_this_round": 14.0,
+    "cumulative_points": 51.0,
+    "championship_position": 5
+  },
+  {
+    "round": 7,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 6
+  },
+  {
+    "round": 7,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 14.0,
+    "championship_position": 7
+  },
+  {
+    "round": 7,
+    "team": "Racing Bulls",
+    "points_this_round": 2.0,
+    "cumulative_points": 10.0,
+    "championship_position": 8
+  },
+  {
+    "round": 7,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 7.0,
+    "championship_position": 9
+  },
+  {
+    "round": 7,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 10
+  },
+  {
+    "round": 8,
+    "team": "McLaren",
+    "points_this_round": 40.0,
+    "cumulative_points": 319.0,
+    "championship_position": 1
+  },
+  {
+    "round": 8,
+    "team": "Mercedes",
+    "points_this_round": 0.0,
+    "cumulative_points": 147.0,
+    "championship_position": 2
+  },
+  {
+    "round": 8,
+    "team": "Red Bull Racing",
+    "points_this_round": 12.0,
+    "cumulative_points": 143.0,
+    "championship_position": 3
+  },
+  {
+    "round": 8,
+    "team": "Ferrari",
+    "points_this_round": 28.0,
+    "cumulative_points": 142.0,
+    "championship_position": 4
+  },
+  {
+    "round": 8,
+    "team": "Williams",
+    "points_this_round": 3.0,
+    "cumulative_points": 54.0,
+    "championship_position": 5
+  },
+  {
+    "round": 8,
+    "team": "Haas F1 Team",
+    "points_this_round": 6.0,
+    "cumulative_points": 26.0,
+    "championship_position": 6
+  },
+  {
+    "round": 8,
+    "team": "Racing Bulls",
+    "points_this_round": 12.0,
+    "cumulative_points": 22.0,
+    "championship_position": 7
+  },
+  {
+    "round": 8,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 14.0,
+    "championship_position": 8
+  },
+  {
+    "round": 8,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 7.0,
+    "championship_position": 9
+  },
+  {
+    "round": 8,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 6.0,
+    "championship_position": 10
+  },
+  {
+    "round": 9,
+    "team": "McLaren",
+    "points_this_round": 43.0,
+    "cumulative_points": 362.0,
+    "championship_position": 1
+  },
+  {
+    "round": 9,
+    "team": "Ferrari",
+    "points_this_round": 23.0,
+    "cumulative_points": 165.0,
+    "championship_position": 2
+  },
+  {
+    "round": 9,
+    "team": "Mercedes",
+    "points_this_round": 12.0,
+    "cumulative_points": 159.0,
+    "championship_position": 3
+  },
+  {
+    "round": 9,
+    "team": "Red Bull Racing",
+    "points_this_round": 1.0,
+    "cumulative_points": 144.0,
+    "championship_position": 4
+  },
+  {
+    "round": 9,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 54.0,
+    "championship_position": 5
+  },
+  {
+    "round": 9,
+    "team": "Racing Bulls",
+    "points_this_round": 6.0,
+    "cumulative_points": 28.0,
+    "championship_position": 6
+  },
+  {
+    "round": 9,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 26.0,
+    "championship_position": 7
+  },
+  {
+    "round": 9,
+    "team": "Aston Martin",
+    "points_this_round": 2.0,
+    "cumulative_points": 16.0,
+    "championship_position": 8
+  },
+  {
+    "round": 9,
+    "team": "Kick Sauber",
+    "points_this_round": 10.0,
+    "cumulative_points": 16.0,
+    "championship_position": 9
+  },
+  {
+    "round": 9,
+    "team": "Alpine",
+    "points_this_round": 4.0,
+    "cumulative_points": 11.0,
+    "championship_position": 10
+  },
+  {
+    "round": 10,
+    "team": "McLaren",
+    "points_this_round": 12.0,
+    "cumulative_points": 374.0,
+    "championship_position": 1
+  },
+  {
+    "round": 10,
+    "team": "Mercedes",
+    "points_this_round": 40.0,
+    "cumulative_points": 199.0,
+    "championship_position": 2
+  },
+  {
+    "round": 10,
+    "team": "Ferrari",
+    "points_this_round": 18.0,
+    "cumulative_points": 183.0,
+    "championship_position": 3
+  },
+  {
+    "round": 10,
+    "team": "Red Bull Racing",
+    "points_this_round": 18.0,
+    "cumulative_points": 162.0,
+    "championship_position": 4
+  },
+  {
+    "round": 10,
+    "team": "Williams",
+    "points_this_round": 1.0,
+    "cumulative_points": 55.0,
+    "championship_position": 5
+  },
+  {
+    "round": 10,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 28.0,
+    "championship_position": 6
+  },
+  {
+    "round": 10,
+    "team": "Haas F1 Team",
+    "points_this_round": 2.0,
+    "cumulative_points": 28.0,
+    "championship_position": 7
+  },
+  {
+    "round": 10,
+    "team": "Aston Martin",
+    "points_this_round": 6.0,
+    "cumulative_points": 22.0,
+    "championship_position": 8
+  },
+  {
+    "round": 10,
+    "team": "Kick Sauber",
+    "points_this_round": 4.0,
+    "cumulative_points": 20.0,
+    "championship_position": 9
+  },
+  {
+    "round": 10,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 11.0,
+    "championship_position": 10
+  },
+  {
+    "round": 11,
+    "team": "McLaren",
+    "points_this_round": 43.0,
+    "cumulative_points": 417.0,
+    "championship_position": 1
+  },
+  {
+    "round": 11,
+    "team": "Ferrari",
+    "points_this_round": 27.0,
+    "cumulative_points": 210.0,
+    "championship_position": 2
+  },
+  {
+    "round": 11,
+    "team": "Mercedes",
+    "points_this_round": 10.0,
+    "cumulative_points": 209.0,
+    "championship_position": 3
+  },
+  {
+    "round": 11,
+    "team": "Red Bull Racing",
+    "points_this_round": 0.0,
+    "cumulative_points": 162.0,
+    "championship_position": 4
+  },
+  {
+    "round": 11,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 55.0,
+    "championship_position": 5
+  },
+  {
+    "round": 11,
+    "team": "Racing Bulls",
+    "points_this_round": 8.0,
+    "cumulative_points": 36.0,
+    "championship_position": 6
+  },
+  {
+    "round": 11,
+    "team": "Haas F1 Team",
+    "points_this_round": 1.0,
+    "cumulative_points": 29.0,
+    "championship_position": 7
+  },
+  {
+    "round": 11,
+    "team": "Aston Martin",
+    "points_this_round": 6.0,
+    "cumulative_points": 28.0,
+    "championship_position": 8
+  },
+  {
+    "round": 11,
+    "team": "Kick Sauber",
+    "points_this_round": 6.0,
+    "cumulative_points": 26.0,
+    "championship_position": 9
+  },
+  {
+    "round": 11,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 11.0,
+    "championship_position": 10
+  },
+  {
+    "round": 12,
+    "team": "McLaren",
+    "points_this_round": 43.0,
+    "cumulative_points": 460.0,
+    "championship_position": 1
+  },
+  {
+    "round": 12,
+    "team": "Ferrari",
+    "points_this_round": 12.0,
+    "cumulative_points": 222.0,
+    "championship_position": 2
+  },
+  {
+    "round": 12,
+    "team": "Mercedes",
+    "points_this_round": 1.0,
+    "cumulative_points": 210.0,
+    "championship_position": 3
+  },
+  {
+    "round": 12,
+    "team": "Red Bull Racing",
+    "points_this_round": 10.0,
+    "cumulative_points": 172.0,
+    "championship_position": 4
+  },
+  {
+    "round": 12,
+    "team": "Williams",
+    "points_this_round": 4.0,
+    "cumulative_points": 59.0,
+    "championship_position": 5
+  },
+  {
+    "round": 12,
+    "team": "Kick Sauber",
+    "points_this_round": 15.0,
+    "cumulative_points": 41.0,
+    "championship_position": 6
+  },
+  {
+    "round": 12,
+    "team": "Aston Martin",
+    "points_this_round": 8.0,
+    "cumulative_points": 36.0,
+    "championship_position": 7
+  },
+  {
+    "round": 12,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 36.0,
+    "championship_position": 8
+  },
+  {
+    "round": 12,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 29.0,
+    "championship_position": 9
+  },
+  {
+    "round": 12,
+    "team": "Alpine",
+    "points_this_round": 8.0,
+    "cumulative_points": 19.0,
+    "championship_position": 10
+  },
+  {
+    "round": 13,
+    "team": "McLaren",
+    "points_this_round": 56.0,
+    "cumulative_points": 516.0,
+    "championship_position": 1
+  },
+  {
+    "round": 13,
+    "team": "Ferrari",
+    "points_this_round": 26.0,
+    "cumulative_points": 248.0,
+    "championship_position": 2
+  },
+  {
+    "round": 13,
+    "team": "Mercedes",
+    "points_this_round": 10.0,
+    "cumulative_points": 220.0,
+    "championship_position": 3
+  },
+  {
+    "round": 13,
+    "team": "Red Bull Racing",
+    "points_this_round": 20.0,
+    "cumulative_points": 192.0,
+    "championship_position": 4
+  },
+  {
+    "round": 13,
+    "team": "Williams",
+    "points_this_round": 11.0,
+    "cumulative_points": 70.0,
+    "championship_position": 5
+  },
+  {
+    "round": 13,
+    "team": "Kick Sauber",
+    "points_this_round": 2.0,
+    "cumulative_points": 43.0,
+    "championship_position": 6
+  },
+  {
+    "round": 13,
+    "team": "Racing Bulls",
+    "points_this_round": 5.0,
+    "cumulative_points": 41.0,
+    "championship_position": 7
+  },
+  {
+    "round": 13,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 36.0,
+    "championship_position": 8
+  },
+  {
+    "round": 13,
+    "team": "Haas F1 Team",
+    "points_this_round": 6.0,
+    "cumulative_points": 35.0,
+    "championship_position": 9
+  },
+  {
+    "round": 13,
+    "team": "Alpine",
+    "points_this_round": 1.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 14,
+    "team": "McLaren",
+    "points_this_round": 43.0,
+    "cumulative_points": 559.0,
+    "championship_position": 1
+  },
+  {
+    "round": 14,
+    "team": "Ferrari",
+    "points_this_round": 12.0,
+    "cumulative_points": 260.0,
+    "championship_position": 2
+  },
+  {
+    "round": 14,
+    "team": "Mercedes",
+    "points_this_round": 16.0,
+    "cumulative_points": 236.0,
+    "championship_position": 3
+  },
+  {
+    "round": 14,
+    "team": "Red Bull Racing",
+    "points_this_round": 2.0,
+    "cumulative_points": 194.0,
+    "championship_position": 4
+  },
+  {
+    "round": 14,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 70.0,
+    "championship_position": 5
+  },
+  {
+    "round": 14,
+    "team": "Aston Martin",
+    "points_this_round": 16.0,
+    "cumulative_points": 52.0,
+    "championship_position": 6
+  },
+  {
+    "round": 14,
+    "team": "Kick Sauber",
+    "points_this_round": 8.0,
+    "cumulative_points": 51.0,
+    "championship_position": 7
+  },
+  {
+    "round": 14,
+    "team": "Racing Bulls",
+    "points_this_round": 4.0,
+    "cumulative_points": 45.0,
+    "championship_position": 8
+  },
+  {
+    "round": 14,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 35.0,
+    "championship_position": 9
+  },
+  {
+    "round": 14,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 15,
+    "team": "McLaren",
+    "points_this_round": 25.0,
+    "cumulative_points": 584.0,
+    "championship_position": 1
+  },
+  {
+    "round": 15,
+    "team": "Ferrari",
+    "points_this_round": 0.0,
+    "cumulative_points": 260.0,
+    "championship_position": 2
+  },
+  {
+    "round": 15,
+    "team": "Mercedes",
+    "points_this_round": 12.0,
+    "cumulative_points": 248.0,
+    "championship_position": 3
+  },
+  {
+    "round": 15,
+    "team": "Red Bull Racing",
+    "points_this_round": 20.0,
+    "cumulative_points": 214.0,
+    "championship_position": 4
+  },
+  {
+    "round": 15,
+    "team": "Williams",
+    "points_this_round": 10.0,
+    "cumulative_points": 80.0,
+    "championship_position": 5
+  },
+  {
+    "round": 15,
+    "team": "Aston Martin",
+    "points_this_round": 10.0,
+    "cumulative_points": 62.0,
+    "championship_position": 6
+  },
+  {
+    "round": 15,
+    "team": "Racing Bulls",
+    "points_this_round": 15.0,
+    "cumulative_points": 60.0,
+    "championship_position": 7
+  },
+  {
+    "round": 15,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 51.0,
+    "championship_position": 8
+  },
+  {
+    "round": 15,
+    "team": "Haas F1 Team",
+    "points_this_round": 9.0,
+    "cumulative_points": 44.0,
+    "championship_position": 9
+  },
+  {
+    "round": 15,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 16,
+    "team": "McLaren",
+    "points_this_round": 33.0,
+    "cumulative_points": 617.0,
+    "championship_position": 1
+  },
+  {
+    "round": 16,
+    "team": "Ferrari",
+    "points_this_round": 20.0,
+    "cumulative_points": 280.0,
+    "championship_position": 2
+  },
+  {
+    "round": 16,
+    "team": "Mercedes",
+    "points_this_round": 12.0,
+    "cumulative_points": 260.0,
+    "championship_position": 3
+  },
+  {
+    "round": 16,
+    "team": "Red Bull Racing",
+    "points_this_round": 25.0,
+    "cumulative_points": 239.0,
+    "championship_position": 4
+  },
+  {
+    "round": 16,
+    "team": "Williams",
+    "points_this_round": 6.0,
+    "cumulative_points": 86.0,
+    "championship_position": 5
+  },
+  {
+    "round": 16,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 62.0,
+    "championship_position": 6
+  },
+  {
+    "round": 16,
+    "team": "Racing Bulls",
+    "points_this_round": 1.0,
+    "cumulative_points": 61.0,
+    "championship_position": 7
+  },
+  {
+    "round": 16,
+    "team": "Kick Sauber",
+    "points_this_round": 4.0,
+    "cumulative_points": 55.0,
+    "championship_position": 8
+  },
+  {
+    "round": 16,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 44.0,
+    "championship_position": 9
+  },
+  {
+    "round": 16,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 17,
+    "team": "McLaren",
+    "points_this_round": 6.0,
+    "cumulative_points": 623.0,
+    "championship_position": 1
+  },
+  {
+    "round": 17,
+    "team": "Mercedes",
+    "points_this_round": 30.0,
+    "cumulative_points": 290.0,
+    "championship_position": 2
+  },
+  {
+    "round": 17,
+    "team": "Ferrari",
+    "points_this_round": 6.0,
+    "cumulative_points": 286.0,
+    "championship_position": 3
+  },
+  {
+    "round": 17,
+    "team": "Red Bull Racing",
+    "points_this_round": 33.0,
+    "cumulative_points": 272.0,
+    "championship_position": 4
+  },
+  {
+    "round": 17,
+    "team": "Williams",
+    "points_this_round": 15.0,
+    "cumulative_points": 101.0,
+    "championship_position": 5
+  },
+  {
+    "round": 17,
+    "team": "Racing Bulls",
+    "points_this_round": 11.0,
+    "cumulative_points": 72.0,
+    "championship_position": 6
+  },
+  {
+    "round": 17,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 62.0,
+    "championship_position": 7
+  },
+  {
+    "round": 17,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 55.0,
+    "championship_position": 8
+  },
+  {
+    "round": 17,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 44.0,
+    "championship_position": 9
+  },
+  {
+    "round": 17,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 18,
+    "team": "McLaren",
+    "points_this_round": 27.0,
+    "cumulative_points": 650.0,
+    "championship_position": 1
+  },
+  {
+    "round": 18,
+    "team": "Mercedes",
+    "points_this_round": 35.0,
+    "cumulative_points": 325.0,
+    "championship_position": 2
+  },
+  {
+    "round": 18,
+    "team": "Ferrari",
+    "points_this_round": 12.0,
+    "cumulative_points": 298.0,
+    "championship_position": 3
+  },
+  {
+    "round": 18,
+    "team": "Red Bull Racing",
+    "points_this_round": 18.0,
+    "cumulative_points": 290.0,
+    "championship_position": 4
+  },
+  {
+    "round": 18,
+    "team": "Williams",
+    "points_this_round": 1.0,
+    "cumulative_points": 102.0,
+    "championship_position": 5
+  },
+  {
+    "round": 18,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 72.0,
+    "championship_position": 6
+  },
+  {
+    "round": 18,
+    "team": "Aston Martin",
+    "points_this_round": 6.0,
+    "cumulative_points": 68.0,
+    "championship_position": 7
+  },
+  {
+    "round": 18,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 55.0,
+    "championship_position": 8
+  },
+  {
+    "round": 18,
+    "team": "Haas F1 Team",
+    "points_this_round": 2.0,
+    "cumulative_points": 46.0,
+    "championship_position": 9
+  },
+  {
+    "round": 18,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 19,
+    "team": "McLaren",
+    "points_this_round": 28.0,
+    "cumulative_points": 678.0,
+    "championship_position": 1
+  },
+  {
+    "round": 19,
+    "team": "Mercedes",
+    "points_this_round": 16.0,
+    "cumulative_points": 341.0,
+    "championship_position": 2
+  },
+  {
+    "round": 19,
+    "team": "Ferrari",
+    "points_this_round": 36.0,
+    "cumulative_points": 334.0,
+    "championship_position": 3
+  },
+  {
+    "round": 19,
+    "team": "Red Bull Racing",
+    "points_this_round": 41.0,
+    "cumulative_points": 331.0,
+    "championship_position": 4
+  },
+  {
+    "round": 19,
+    "team": "Williams",
+    "points_this_round": 9.0,
+    "cumulative_points": 111.0,
+    "championship_position": 5
+  },
+  {
+    "round": 19,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 72.0,
+    "championship_position": 6
+  },
+  {
+    "round": 19,
+    "team": "Aston Martin",
+    "points_this_round": 1.0,
+    "cumulative_points": 69.0,
+    "championship_position": 7
+  },
+  {
+    "round": 19,
+    "team": "Kick Sauber",
+    "points_this_round": 4.0,
+    "cumulative_points": 59.0,
+    "championship_position": 8
+  },
+  {
+    "round": 19,
+    "team": "Haas F1 Team",
+    "points_this_round": 2.0,
+    "cumulative_points": 48.0,
+    "championship_position": 9
+  },
+  {
+    "round": 19,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 20,
+    "team": "McLaren",
+    "points_this_round": 35.0,
+    "cumulative_points": 713.0,
+    "championship_position": 1
+  },
+  {
+    "round": 20,
+    "team": "Ferrari",
+    "points_this_round": 22.0,
+    "cumulative_points": 356.0,
+    "championship_position": 2
+  },
+  {
+    "round": 20,
+    "team": "Mercedes",
+    "points_this_round": 14.0,
+    "cumulative_points": 355.0,
+    "championship_position": 3
+  },
+  {
+    "round": 20,
+    "team": "Red Bull Racing",
+    "points_this_round": 15.0,
+    "cumulative_points": 346.0,
+    "championship_position": 4
+  },
+  {
+    "round": 20,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 111.0,
+    "championship_position": 5
+  },
+  {
+    "round": 20,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 72.0,
+    "championship_position": 6
+  },
+  {
+    "round": 20,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 69.0,
+    "championship_position": 7
+  },
+  {
+    "round": 20,
+    "team": "Haas F1 Team",
+    "points_this_round": 14.0,
+    "cumulative_points": 62.0,
+    "championship_position": 8
+  },
+  {
+    "round": 20,
+    "team": "Kick Sauber",
+    "points_this_round": 1.0,
+    "cumulative_points": 60.0,
+    "championship_position": 9
+  },
+  {
+    "round": 20,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 20.0,
+    "championship_position": 10
+  },
+  {
+    "round": 21,
+    "team": "McLaren",
+    "points_this_round": 43.0,
+    "cumulative_points": 756.0,
+    "championship_position": 1
+  },
+  {
+    "round": 21,
+    "team": "Mercedes",
+    "points_this_round": 43.0,
+    "cumulative_points": 398.0,
+    "championship_position": 2
+  },
+  {
+    "round": 21,
+    "team": "Red Bull Racing",
+    "points_this_round": 20.0,
+    "cumulative_points": 366.0,
+    "championship_position": 3
+  },
+  {
+    "round": 21,
+    "team": "Ferrari",
+    "points_this_round": 6.0,
+    "cumulative_points": 362.0,
+    "championship_position": 4
+  },
+  {
+    "round": 21,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 111.0,
+    "championship_position": 5
+  },
+  {
+    "round": 21,
+    "team": "Racing Bulls",
+    "points_this_round": 10.0,
+    "cumulative_points": 82.0,
+    "championship_position": 6
+  },
+  {
+    "round": 21,
+    "team": "Aston Martin",
+    "points_this_round": 3.0,
+    "cumulative_points": 72.0,
+    "championship_position": 7
+  },
+  {
+    "round": 21,
+    "team": "Haas F1 Team",
+    "points_this_round": 8.0,
+    "cumulative_points": 70.0,
+    "championship_position": 8
+  },
+  {
+    "round": 21,
+    "team": "Kick Sauber",
+    "points_this_round": 2.0,
+    "cumulative_points": 62.0,
+    "championship_position": 9
+  },
+  {
+    "round": 21,
+    "team": "Alpine",
+    "points_this_round": 2.0,
+    "cumulative_points": 22.0,
+    "championship_position": 10
+  },
+  {
+    "round": 22,
+    "team": "McLaren",
+    "points_this_round": 0.0,
+    "cumulative_points": 756.0,
+    "championship_position": 1
+  },
+  {
+    "round": 22,
+    "team": "Mercedes",
+    "points_this_round": 33.0,
+    "cumulative_points": 431.0,
+    "championship_position": 2
+  },
+  {
+    "round": 22,
+    "team": "Red Bull Racing",
+    "points_this_round": 25.0,
+    "cumulative_points": 391.0,
+    "championship_position": 3
+  },
+  {
+    "round": 22,
+    "team": "Ferrari",
+    "points_this_round": 16.0,
+    "cumulative_points": 378.0,
+    "championship_position": 4
+  },
+  {
+    "round": 22,
+    "team": "Williams",
+    "points_this_round": 10.0,
+    "cumulative_points": 121.0,
+    "championship_position": 5
+  },
+  {
+    "round": 22,
+    "team": "Racing Bulls",
+    "points_this_round": 8.0,
+    "cumulative_points": 90.0,
+    "championship_position": 6
+  },
+  {
+    "round": 22,
+    "team": "Haas F1 Team",
+    "points_this_round": 3.0,
+    "cumulative_points": 73.0,
+    "championship_position": 7
+  },
+  {
+    "round": 22,
+    "team": "Aston Martin",
+    "points_this_round": 0.0,
+    "cumulative_points": 72.0,
+    "championship_position": 8
+  },
+  {
+    "round": 22,
+    "team": "Kick Sauber",
+    "points_this_round": 6.0,
+    "cumulative_points": 68.0,
+    "championship_position": 9
+  },
+  {
+    "round": 22,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 22.0,
+    "championship_position": 10
+  },
+  {
+    "round": 23,
+    "team": "McLaren",
+    "points_this_round": 44.0,
+    "cumulative_points": 800.0,
+    "championship_position": 1
+  },
+  {
+    "round": 23,
+    "team": "Mercedes",
+    "points_this_round": 28.0,
+    "cumulative_points": 459.0,
+    "championship_position": 2
+  },
+  {
+    "round": 23,
+    "team": "Red Bull Racing",
+    "points_this_round": 35.0,
+    "cumulative_points": 426.0,
+    "championship_position": 3
+  },
+  {
+    "round": 23,
+    "team": "Ferrari",
+    "points_this_round": 4.0,
+    "cumulative_points": 382.0,
+    "championship_position": 4
+  },
+  {
+    "round": 23,
+    "team": "Williams",
+    "points_this_round": 16.0,
+    "cumulative_points": 137.0,
+    "championship_position": 5
+  },
+  {
+    "round": 23,
+    "team": "Racing Bulls",
+    "points_this_round": 2.0,
+    "cumulative_points": 92.0,
+    "championship_position": 6
+  },
+  {
+    "round": 23,
+    "team": "Aston Martin",
+    "points_this_round": 8.0,
+    "cumulative_points": 80.0,
+    "championship_position": 7
+  },
+  {
+    "round": 23,
+    "team": "Haas F1 Team",
+    "points_this_round": 0.0,
+    "cumulative_points": 73.0,
+    "championship_position": 8
+  },
+  {
+    "round": 23,
+    "team": "Kick Sauber",
+    "points_this_round": 0.0,
+    "cumulative_points": 68.0,
+    "championship_position": 9
+  },
+  {
+    "round": 23,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 22.0,
+    "championship_position": 10
+  },
+  {
+    "round": 24,
+    "team": "McLaren",
+    "points_this_round": 33.0,
+    "cumulative_points": 833.0,
+    "championship_position": 1
+  },
+  {
+    "round": 24,
+    "team": "Mercedes",
+    "points_this_round": 10.0,
+    "cumulative_points": 469.0,
+    "championship_position": 2
+  },
+  {
+    "round": 24,
+    "team": "Red Bull Racing",
+    "points_this_round": 25.0,
+    "cumulative_points": 451.0,
+    "championship_position": 3
+  },
+  {
+    "round": 24,
+    "team": "Ferrari",
+    "points_this_round": 16.0,
+    "cumulative_points": 398.0,
+    "championship_position": 4
+  },
+  {
+    "round": 24,
+    "team": "Williams",
+    "points_this_round": 0.0,
+    "cumulative_points": 137.0,
+    "championship_position": 5
+  },
+  {
+    "round": 24,
+    "team": "Racing Bulls",
+    "points_this_round": 0.0,
+    "cumulative_points": 92.0,
+    "championship_position": 6
+  },
+  {
+    "round": 24,
+    "team": "Aston Martin",
+    "points_this_round": 9.0,
+    "cumulative_points": 89.0,
+    "championship_position": 7
+  },
+  {
+    "round": 24,
+    "team": "Haas F1 Team",
+    "points_this_round": 6.0,
+    "cumulative_points": 79.0,
+    "championship_position": 8
+  },
+  {
+    "round": 24,
+    "team": "Kick Sauber",
+    "points_this_round": 2.0,
+    "cumulative_points": 70.0,
+    "championship_position": 9
+  },
+  {
+    "round": 24,
+    "team": "Alpine",
+    "points_this_round": 0.0,
+    "cumulative_points": 22.0,
+    "championship_position": 10
+  }
+]

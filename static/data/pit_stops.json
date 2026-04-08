@@ -1,0 +1,8412 @@
+[
+  {
+    "round": 1,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.91
+  },
+  {
+    "round": 1,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 17.066
+  },
+  {
+    "round": 1,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.293
+  },
+  {
+    "round": 1,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.675
+  },
+  {
+    "round": 1,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 18.832
+  },
+  {
+    "round": 1,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.57
+  },
+  {
+    "round": 1,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.338
+  },
+  {
+    "round": 1,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.062
+  },
+  {
+    "round": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.836
+  },
+  {
+    "round": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.435
+  },
+  {
+    "round": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.135
+  },
+  {
+    "round": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 19.06
+  },
+  {
+    "round": 1,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 21.968
+  },
+  {
+    "round": 1,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.702
+  },
+  {
+    "round": 1,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.365
+  },
+  {
+    "round": 1,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 22.298
+  },
+  {
+    "round": 1,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 4,
+    "lap": 39.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.659
+  },
+  {
+    "round": 1,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.488
+  },
+  {
+    "round": 1,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.642
+  },
+  {
+    "round": 1,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.363
+  },
+  {
+    "round": 1,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.407
+  },
+  {
+    "round": 1,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.016
+  },
+  {
+    "round": 1,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 26.069
+  },
+  {
+    "round": 1,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.98
+  },
+  {
+    "round": 1,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.838
+  },
+  {
+    "round": 1,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.732
+  },
+  {
+    "round": 1,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 19.609
+  },
+  {
+    "round": 1,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 5,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.735
+  },
+  {
+    "round": 1,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.732
+  },
+  {
+    "round": 1,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.342
+  },
+  {
+    "round": 1,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.85
+  },
+  {
+    "round": 1,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 18.609
+  },
+  {
+    "round": 1,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 5,
+    "lap": 47.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 20.919
+  },
+  {
+    "round": 1,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.309
+  },
+  {
+    "round": 1,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.012
+  },
+  {
+    "round": 1,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.202
+  },
+  {
+    "round": 1,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.123
+  },
+  {
+    "round": 1,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 20.163
+  },
+  {
+    "round": 1,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.769
+  },
+  {
+    "round": 1,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.161
+  },
+  {
+    "round": 1,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 18.769
+  },
+  {
+    "round": 1,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.029
+  },
+  {
+    "round": 1,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.178
+  },
+  {
+    "round": 1,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.621
+  },
+  {
+    "round": 1,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.225
+  },
+  {
+    "round": 1,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 4,
+    "lap": 34.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 18.143
+  },
+  {
+    "round": 1,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 5,
+    "lap": 47.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 24.467
+  },
+  {
+    "round": 1,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.499
+  },
+  {
+    "round": 1,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 12.853
+  },
+  {
+    "round": 1,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 12.783
+  },
+  {
+    "round": 1,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 4,
+    "lap": 34.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 18.517
+  },
+  {
+    "round": 1,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 17.905
+  },
+  {
+    "round": 1,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.459
+  },
+  {
+    "round": 1,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.56
+  },
+  {
+    "round": 1,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.664
+  },
+  {
+    "round": 1,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 4,
+    "lap": 39.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.947
+  },
+  {
+    "round": 1,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 5,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.961
+  },
+  {
+    "round": 1,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.046
+  },
+  {
+    "round": 1,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.957
+  },
+  {
+    "round": 1,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 12.801
+  },
+  {
+    "round": 1,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 4,
+    "lap": 34.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 19.617
+  },
+  {
+    "round": 1,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.751
+  },
+  {
+    "round": 1,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.826
+  },
+  {
+    "round": 1,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.201
+  },
+  {
+    "round": 1,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.763
+  },
+  {
+    "round": 1,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 4,
+    "lap": 34.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 19.247
+  },
+  {
+    "round": 1,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.44
+  },
+  {
+    "round": 1,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.721
+  },
+  {
+    "round": 1,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 16.135
+  },
+  {
+    "round": 1,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.469
+  },
+  {
+    "round": 1,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 18.751
+  },
+  {
+    "round": 1,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 5,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 18.924
+  },
+  {
+    "round": 1,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 14.912
+  },
+  {
+    "round": 1,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 15.145
+  },
+  {
+    "round": 1,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.554
+  },
+  {
+    "round": 1,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 4,
+    "lap": 33.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.948
+  },
+  {
+    "round": 1,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 5,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 19.268
+  },
+  {
+    "round": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.453
+  },
+  {
+    "round": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 3.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 13.806
+  },
+  {
+    "round": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 4.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 12.991
+  },
+  {
+    "round": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 34.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.659
+  },
+  {
+    "round": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 5,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 18.82
+  },
+  {
+    "round": 2,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.503
+  },
+  {
+    "round": 2,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 4.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 2,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.787
+  },
+  {
+    "round": 2,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.885
+  },
+  {
+    "round": 2,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.363
+  },
+  {
+    "round": 2,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.854
+  },
+  {
+    "round": 2,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.749
+  },
+  {
+    "round": 2,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.066
+  },
+  {
+    "round": 2,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.875
+  },
+  {
+    "round": 2,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 33.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.259
+  },
+  {
+    "round": 2,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.355
+  },
+  {
+    "round": 2,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 37.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.394
+  },
+  {
+    "round": 2,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.981
+  },
+  {
+    "round": 2,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.522
+  },
+  {
+    "round": 2,
+    "driver": "LAW",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.316
+  },
+  {
+    "round": 2,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.282
+  },
+  {
+    "round": 2,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.202
+  },
+  {
+    "round": 2,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.04
+  },
+  {
+    "round": 2,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.855
+  },
+  {
+    "round": 2,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.285
+  },
+  {
+    "round": 2,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.836
+  },
+  {
+    "round": 2,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.895
+  },
+  {
+    "round": 2,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.471
+  },
+  {
+    "round": 2,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 35.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.492
+  },
+  {
+    "round": 2,
+    "driver": "TSU",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 37.94
+  },
+  {
+    "round": 2,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.474
+  },
+  {
+    "round": 3,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.0
+  },
+  {
+    "round": 3,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.682
+  },
+  {
+    "round": 3,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.344
+  },
+  {
+    "round": 3,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.812
+  },
+  {
+    "round": 3,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.359
+  },
+  {
+    "round": 3,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 23.157
+  },
+  {
+    "round": 3,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 26.02
+  },
+  {
+    "round": 3,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.25
+  },
+  {
+    "round": 3,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.016
+  },
+  {
+    "round": 3,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.625
+  },
+  {
+    "round": 3,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.469
+  },
+  {
+    "round": 3,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.234
+  },
+  {
+    "round": 3,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.219
+  },
+  {
+    "round": 3,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.442
+  },
+  {
+    "round": 3,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.917
+  },
+  {
+    "round": 3,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.219
+  },
+  {
+    "round": 3,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.219
+  },
+  {
+    "round": 3,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 23.639
+  },
+  {
+    "round": 3,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 30.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.708
+  },
+  {
+    "round": 3,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.079
+  },
+  {
+    "round": 3,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.578
+  },
+  {
+    "round": 4,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 25.424
+  },
+  {
+    "round": 4,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.091
+  },
+  {
+    "round": 4,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.958
+  },
+  {
+    "round": 4,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.783
+  },
+  {
+    "round": 4,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.859
+  },
+  {
+    "round": 4,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.417
+  },
+  {
+    "round": 4,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 32.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 24.642
+  },
+  {
+    "round": 4,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.643
+  },
+  {
+    "round": 4,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 25.032
+  },
+  {
+    "round": 4,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.069
+  },
+  {
+    "round": 4,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.306
+  },
+  {
+    "round": 4,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.805
+  },
+  {
+    "round": 4,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.139
+  },
+  {
+    "round": 4,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.022
+  },
+  {
+    "round": 4,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.905
+  },
+  {
+    "round": 4,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 6.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.285
+  },
+  {
+    "round": 4,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.422
+  },
+  {
+    "round": 4,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.36
+  },
+  {
+    "round": 4,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.423
+  },
+  {
+    "round": 4,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 5.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.103
+  },
+  {
+    "round": 4,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.187
+  },
+  {
+    "round": 4,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.192
+  },
+  {
+    "round": 4,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 23.942
+  },
+  {
+    "round": 4,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.701
+  },
+  {
+    "round": 4,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.237
+  },
+  {
+    "round": 4,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.615
+  },
+  {
+    "round": 4,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.059
+  },
+  {
+    "round": 4,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.947
+  },
+  {
+    "round": 4,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.165
+  },
+  {
+    "round": 4,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.553
+  },
+  {
+    "round": 4,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.968
+  },
+  {
+    "round": 4,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.939
+  },
+  {
+    "round": 4,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.047
+  },
+  {
+    "round": 4,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.577
+  },
+  {
+    "round": 4,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.455
+  },
+  {
+    "round": 4,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 36.961
+  },
+  {
+    "round": 4,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 4,
+    "lap": 45.0,
+    "compound_from": "SOFT",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 4,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.603
+  },
+  {
+    "round": 4,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.491
+  },
+  {
+    "round": 4,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.466
+  },
+  {
+    "round": 4,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.795
+  },
+  {
+    "round": 4,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 26.526
+  },
+  {
+    "round": 4,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.242
+  },
+  {
+    "round": 5,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.118
+  },
+  {
+    "round": 5,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.987
+  },
+  {
+    "round": 5,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.469
+  },
+  {
+    "round": 5,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.942
+  },
+  {
+    "round": 5,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.845
+  },
+  {
+    "round": 5,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.407
+  },
+  {
+    "round": 5,
+    "driver": "DOO",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.634
+  },
+  {
+    "round": 5,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 34.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.699
+  },
+  {
+    "round": 5,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.281
+  },
+  {
+    "round": 5,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.5
+  },
+  {
+    "round": 5,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.548
+  },
+  {
+    "round": 5,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.153
+  },
+  {
+    "round": 5,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 34.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.394
+  },
+  {
+    "round": 5,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.563
+  },
+  {
+    "round": 5,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.301
+  },
+  {
+    "round": 5,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.235
+  },
+  {
+    "round": 5,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.996
+  },
+  {
+    "round": 5,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 39.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.466
+  },
+  {
+    "round": 5,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 5,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 26.05
+  },
+  {
+    "round": 6,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.972
+  },
+  {
+    "round": 6,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.489
+  },
+  {
+    "round": 6,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.43
+  },
+  {
+    "round": 6,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": null,
+    "compound_to": null,
+    "duration_sec": 22.199
+  },
+  {
+    "round": 6,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.089
+  },
+  {
+    "round": 6,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": null,
+    "compound_to": null,
+    "duration_sec": 22.199
+  },
+  {
+    "round": 6,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.15
+  },
+  {
+    "round": 6,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.16
+  },
+  {
+    "round": 6,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.376
+  },
+  {
+    "round": 6,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 6,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.158
+  },
+  {
+    "round": 6,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.004
+  },
+  {
+    "round": 6,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": null,
+    "compound_to": "HARD",
+    "duration_sec": 23.074
+  },
+  {
+    "round": 6,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.095
+  },
+  {
+    "round": 6,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 24.208
+  },
+  {
+    "round": 6,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.525
+  },
+  {
+    "round": 6,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": null,
+    "compound_to": null,
+    "duration_sec": 22.283
+  },
+  {
+    "round": 6,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.581
+  },
+  {
+    "round": 6,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.44
+  },
+  {
+    "round": 7,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.566
+  },
+  {
+    "round": 7,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 29.825
+  },
+  {
+    "round": 7,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.237
+  },
+  {
+    "round": 7,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.995
+  },
+  {
+    "round": 7,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.94
+  },
+  {
+    "round": 7,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 31.376
+  },
+  {
+    "round": 7,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 56.723
+  },
+  {
+    "round": 7,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.775
+  },
+  {
+    "round": 7,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.752
+  },
+  {
+    "round": 7,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.886
+  },
+  {
+    "round": 7,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.258
+  },
+  {
+    "round": 7,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 31.169
+  },
+  {
+    "round": 7,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 31.522
+  },
+  {
+    "round": 7,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 31.877
+  },
+  {
+    "round": 7,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.144
+  },
+  {
+    "round": 7,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.279
+  },
+  {
+    "round": 7,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.038
+  },
+  {
+    "round": 7,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.968
+  },
+  {
+    "round": 7,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.266
+  },
+  {
+    "round": 7,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.652
+  },
+  {
+    "round": 7,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.237
+  },
+  {
+    "round": 7,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.587
+  },
+  {
+    "round": 7,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 31.974
+  },
+  {
+    "round": 7,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.507
+  },
+  {
+    "round": 7,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 31.796
+  },
+  {
+    "round": 7,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.472
+  },
+  {
+    "round": 7,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.935
+  },
+  {
+    "round": 7,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 30.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.461
+  },
+  {
+    "round": 7,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.716
+  },
+  {
+    "round": 7,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.72
+  },
+  {
+    "round": 7,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.148
+  },
+  {
+    "round": 7,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 30.517
+  },
+  {
+    "round": 7,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 31.266
+  },
+  {
+    "round": 7,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 34.519
+  },
+  {
+    "round": 7,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.97
+  },
+  {
+    "round": 7,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.051
+  },
+  {
+    "round": 7,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 29.784
+  },
+  {
+    "round": 8,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.882
+  },
+  {
+    "round": 8,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.985
+  },
+  {
+    "round": 8,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 25.468
+  },
+  {
+    "round": 8,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.374
+  },
+  {
+    "round": 8,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 71.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.731
+  },
+  {
+    "round": 8,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 50.169
+  },
+  {
+    "round": 8,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 17.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.433
+  },
+  {
+    "round": 8,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 37.316
+  },
+  {
+    "round": 8,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 24.525
+  },
+  {
+    "round": 8,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 35.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.443
+  },
+  {
+    "round": 8,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.37
+  },
+  {
+    "round": 8,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.641
+  },
+  {
+    "round": 8,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.349
+  },
+  {
+    "round": 8,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 8.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 8,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.094
+  },
+  {
+    "round": 8,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 23.75
+  },
+  {
+    "round": 8,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.516
+  },
+  {
+    "round": 8,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 56.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.041
+  },
+  {
+    "round": 8,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.975
+  },
+  {
+    "round": 8,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 24.49
+  },
+  {
+    "round": 8,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.906
+  },
+  {
+    "round": 8,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.047
+  },
+  {
+    "round": 8,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.531
+  },
+  {
+    "round": 8,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.578
+  },
+  {
+    "round": 8,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.515
+  },
+  {
+    "round": 8,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 50.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.469
+  },
+  {
+    "round": 8,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.64
+  },
+  {
+    "round": 8,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.752
+  },
+  {
+    "round": 8,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.859
+  },
+  {
+    "round": 8,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.93
+  },
+  {
+    "round": 8,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 19.406
+  },
+  {
+    "round": 8,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 62.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.92
+  },
+  {
+    "round": 8,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.977
+  },
+  {
+    "round": 8,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 48.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.406
+  },
+  {
+    "round": 8,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.006
+  },
+  {
+    "round": 8,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.958
+  },
+  {
+    "round": 8,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 64.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.875
+  },
+  {
+    "round": 8,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.486
+  },
+  {
+    "round": 8,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 73.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.892
+  },
+  {
+    "round": 8,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.141
+  },
+  {
+    "round": 8,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 77.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.59
+  },
+  {
+    "round": 9,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 6.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 30.793
+  },
+  {
+    "round": 9,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 37.619
+  },
+  {
+    "round": 9,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 27.0,
+    "compound_from": "SOFT",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 9,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.155
+  },
+  {
+    "round": 9,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.353
+  },
+  {
+    "round": 9,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 54.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.956
+  },
+  {
+    "round": 9,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.358
+  },
+  {
+    "round": 9,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.447
+  },
+  {
+    "round": 9,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.941
+  },
+  {
+    "round": 9,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 35.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.09
+  },
+  {
+    "round": 9,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 54.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.815
+  },
+  {
+    "round": 9,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.085
+  },
+  {
+    "round": 9,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.966
+  },
+  {
+    "round": 9,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.536
+  },
+  {
+    "round": 9,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 39.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.197
+  },
+  {
+    "round": 9,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 54.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.88
+  },
+  {
+    "round": 9,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.148
+  },
+  {
+    "round": 9,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 31.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.123
+  },
+  {
+    "round": 9,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.838
+  },
+  {
+    "round": 9,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.886
+  },
+  {
+    "round": 9,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.169
+  },
+  {
+    "round": 9,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.78
+  },
+  {
+    "round": 9,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.001
+  },
+  {
+    "round": 9,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.391
+  },
+  {
+    "round": 9,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.901
+  },
+  {
+    "round": 9,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.314
+  },
+  {
+    "round": 9,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 45.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.919
+  },
+  {
+    "round": 9,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 56.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.041
+  },
+  {
+    "round": 9,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.946
+  },
+  {
+    "round": 9,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.971
+  },
+  {
+    "round": 9,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.588
+  },
+  {
+    "round": 9,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.798
+  },
+  {
+    "round": 9,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.342
+  },
+  {
+    "round": 9,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.511
+  },
+  {
+    "round": 9,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.873
+  },
+  {
+    "round": 9,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 23.62
+  },
+  {
+    "round": 9,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.673
+  },
+  {
+    "round": 9,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 43.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.48
+  },
+  {
+    "round": 9,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.726
+  },
+  {
+    "round": 9,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.908
+  },
+  {
+    "round": 9,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.771
+  },
+  {
+    "round": 9,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.924
+  },
+  {
+    "round": 9,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.771
+  },
+  {
+    "round": 9,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 23.034
+  },
+  {
+    "round": 9,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 30.55
+  },
+  {
+    "round": 9,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 34.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.212
+  },
+  {
+    "round": 9,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.838
+  },
+  {
+    "round": 9,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.855
+  },
+  {
+    "round": 9,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 24.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.143
+  },
+  {
+    "round": 9,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 44.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.81
+  },
+  {
+    "round": 9,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 54.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 22.258
+  },
+  {
+    "round": 9,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.801
+  },
+  {
+    "round": 9,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.064
+  },
+  {
+    "round": 9,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.804
+  },
+  {
+    "round": 9,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 22.394
+  },
+  {
+    "round": 10,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.797
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.005
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 50.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.519
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 66.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.313
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 4,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.228
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 5,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.313
+  },
+  {
+    "round": 10,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 6,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.234
+  },
+  {
+    "round": 10,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.235
+  },
+  {
+    "round": 10,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 38.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.547
+  },
+  {
+    "round": 10,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.25
+  },
+  {
+    "round": 10,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.927
+  },
+  {
+    "round": 10,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.265
+  },
+  {
+    "round": 10,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.626
+  },
+  {
+    "round": 10,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 27.937
+  },
+  {
+    "round": 10,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.204
+  },
+  {
+    "round": 10,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.172
+  },
+  {
+    "round": 10,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 49.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.828
+  },
+  {
+    "round": 10,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.266
+  },
+  {
+    "round": 10,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.338
+  },
+  {
+    "round": 10,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.312
+  },
+  {
+    "round": 10,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.547
+  },
+  {
+    "round": 10,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.187
+  },
+  {
+    "round": 10,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.169
+  },
+  {
+    "round": 10,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.187
+  },
+  {
+    "round": 10,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.985
+  },
+  {
+    "round": 10,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.204
+  },
+  {
+    "round": 10,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.215
+  },
+  {
+    "round": 10,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.125
+  },
+  {
+    "round": 10,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.063
+  },
+  {
+    "round": 10,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 23.681
+  },
+  {
+    "round": 10,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.325
+  },
+  {
+    "round": 10,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.297
+  },
+  {
+    "round": 10,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.613
+  },
+  {
+    "round": 10,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 45.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.36
+  },
+  {
+    "round": 10,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.332
+  },
+  {
+    "round": 10,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.255
+  },
+  {
+    "round": 10,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.172
+  },
+  {
+    "round": 10,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.422
+  },
+  {
+    "round": 10,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.36
+  },
+  {
+    "round": 10,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.259
+  },
+  {
+    "round": 10,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.406
+  },
+  {
+    "round": 10,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.359
+  },
+  {
+    "round": 10,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 38.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.283
+  },
+  {
+    "round": 10,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 54.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 10,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.488
+  },
+  {
+    "round": 10,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.875
+  },
+  {
+    "round": 10,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.297
+  },
+  {
+    "round": 10,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.25
+  },
+  {
+    "round": 10,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.203
+  },
+  {
+    "round": 10,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.263
+  },
+  {
+    "round": 10,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.328
+  },
+  {
+    "round": 10,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 57.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.453
+  },
+  {
+    "round": 10,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.187
+  },
+  {
+    "round": 10,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.229
+  },
+  {
+    "round": 10,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.157
+  },
+  {
+    "round": 10,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.219
+  },
+  {
+    "round": 10,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 45.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.047
+  },
+  {
+    "round": 10,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 26.454
+  },
+  {
+    "round": 10,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.343
+  },
+  {
+    "round": 10,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.188
+  },
+  {
+    "round": 10,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.344
+  },
+  {
+    "round": 10,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 24.312
+  },
+  {
+    "round": 10,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.234
+  },
+  {
+    "round": 10,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 19.342
+  },
+  {
+    "round": 10,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.188
+  },
+  {
+    "round": 10,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 57.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.266
+  },
+  {
+    "round": 10,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.266
+  },
+  {
+    "round": 10,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.252
+  },
+  {
+    "round": 10,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.141
+  },
+  {
+    "round": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.656
+  },
+  {
+    "round": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 51.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 34.782
+  },
+  {
+    "round": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.821
+  },
+  {
+    "round": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 4,
+    "lap": 67.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.31
+  },
+  {
+    "round": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 5,
+    "lap": 68.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.359
+  },
+  {
+    "round": 10,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 56.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.063
+  },
+  {
+    "round": 10,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 66.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.25
+  },
+  {
+    "round": 10,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.247
+  },
+  {
+    "round": 10,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.25
+  },
+  {
+    "round": 10,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.678
+  },
+  {
+    "round": 10,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 37.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 23.079
+  },
+  {
+    "round": 10,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 67.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.188
+  },
+  {
+    "round": 10,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 4,
+    "lap": 68.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 19.159
+  },
+  {
+    "round": 10,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 5,
+    "lap": 69.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.188
+  },
+  {
+    "round": 11,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.28
+  },
+  {
+    "round": 11,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 11,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.879
+  },
+  {
+    "round": 11,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.984
+  },
+  {
+    "round": 11,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 39.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.781
+  },
+  {
+    "round": 11,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.539
+  },
+  {
+    "round": 11,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.237
+  },
+  {
+    "round": 11,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.969
+  },
+  {
+    "round": 11,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 39.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.202
+  },
+  {
+    "round": 11,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.965
+  },
+  {
+    "round": 11,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 38.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.172
+  },
+  {
+    "round": 11,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.224
+  },
+  {
+    "round": 11,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.596
+  },
+  {
+    "round": 11,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.32
+  },
+  {
+    "round": 11,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 50.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.272
+  },
+  {
+    "round": 11,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.188
+  },
+  {
+    "round": 11,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.064
+  },
+  {
+    "round": 11,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.377
+  },
+  {
+    "round": 11,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.363
+  },
+  {
+    "round": 11,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 49.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.288
+  },
+  {
+    "round": 11,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.961
+  },
+  {
+    "round": 11,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 52.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.358
+  },
+  {
+    "round": 11,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.074
+  },
+  {
+    "round": 11,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 50.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.324
+  },
+  {
+    "round": 11,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.677
+  },
+  {
+    "round": 11,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.077
+  },
+  {
+    "round": 11,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.373
+  },
+  {
+    "round": 11,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 45.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.841
+  },
+  {
+    "round": 11,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.906
+  },
+  {
+    "round": 11,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 21.652
+  },
+  {
+    "round": 11,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.564
+  },
+  {
+    "round": 11,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 30.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.067
+  },
+  {
+    "round": 11,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 60.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 32.9
+  },
+  {
+    "round": 12,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.254
+  },
+  {
+    "round": 12,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.283
+  },
+  {
+    "round": 12,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.697
+  },
+  {
+    "round": 12,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 37.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.582
+  },
+  {
+    "round": 12,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 28.789
+  },
+  {
+    "round": 12,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 9.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.722
+  },
+  {
+    "round": 12,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 20.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.788
+  },
+  {
+    "round": 12,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 4,
+    "lap": 23.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 12,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.092
+  },
+  {
+    "round": 12,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.079
+  },
+  {
+    "round": 12,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.803
+  },
+  {
+    "round": 12,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.463
+  },
+  {
+    "round": 12,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.633
+  },
+  {
+    "round": 12,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.885
+  },
+  {
+    "round": 12,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "SOFT",
+    "duration_sec": 29.198
+  },
+  {
+    "round": 12,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.735
+  },
+  {
+    "round": 12,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.133
+  },
+  {
+    "round": 12,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.089
+  },
+  {
+    "round": 12,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "SOFT",
+    "duration_sec": 28.798
+  },
+  {
+    "round": 12,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 30.633
+  },
+  {
+    "round": 12,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 44.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.211
+  },
+  {
+    "round": 12,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.567
+  },
+  {
+    "round": 12,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.658
+  },
+  {
+    "round": 12,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.388
+  },
+  {
+    "round": 12,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 43.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 40.332
+  },
+  {
+    "round": 12,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 10.0,
+    "compound_from": "HARD",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.665
+  },
+  {
+    "round": 12,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 38.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 28.225
+  },
+  {
+    "round": 12,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 29.511
+  },
+  {
+    "round": 12,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.588
+  },
+  {
+    "round": 12,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 6.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "SOFT",
+    "duration_sec": 29.122
+  },
+  {
+    "round": 12,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 10.0,
+    "compound_from": "SOFT",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.865
+  },
+  {
+    "round": 12,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "SOFT",
+    "duration_sec": 28.53
+  },
+  {
+    "round": 12,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.611
+  },
+  {
+    "round": 12,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 40.111
+  },
+  {
+    "round": 12,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "INTERMEDIATE",
+    "duration_sec": 28.14
+  },
+  {
+    "round": 12,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.647
+  },
+  {
+    "round": 13,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.938
+  },
+  {
+    "round": 13,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.308
+  },
+  {
+    "round": 13,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": 23.625
+  },
+  {
+    "round": 13,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.519
+  },
+  {
+    "round": 13,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": 23.106
+  },
+  {
+    "round": 13,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.375
+  },
+  {
+    "round": 13,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.209
+  },
+  {
+    "round": 13,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.956
+  },
+  {
+    "round": 13,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": 23.41
+  },
+  {
+    "round": 13,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.714
+  },
+  {
+    "round": 13,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.593
+  },
+  {
+    "round": 13,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.478
+  },
+  {
+    "round": 13,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.234
+  },
+  {
+    "round": 13,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 11.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.597
+  },
+  {
+    "round": 13,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": 23.882
+  },
+  {
+    "round": 13,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.235
+  },
+  {
+    "round": 13,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.781
+  },
+  {
+    "round": 13,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "HARD",
+    "duration_sec": 24.357
+  },
+  {
+    "round": 13,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.956
+  },
+  {
+    "round": 13,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.825
+  },
+  {
+    "round": 13,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.733
+  },
+  {
+    "round": 13,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 27.534
+  },
+  {
+    "round": 13,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.631
+  },
+  {
+    "round": 13,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.769
+  },
+  {
+    "round": 13,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.203
+  },
+  {
+    "round": 13,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 12.0,
+    "compound_from": "INTERMEDIATE",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.051
+  },
+  {
+    "round": 14,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.292
+  },
+  {
+    "round": 14,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 38.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.707
+  },
+  {
+    "round": 14,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 39.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.307
+  },
+  {
+    "round": 14,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.188
+  },
+  {
+    "round": 14,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.714
+  },
+  {
+    "round": 14,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 14,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 40.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.867
+  },
+  {
+    "round": 14,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.205
+  },
+  {
+    "round": 14,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 35.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 26.234
+  },
+  {
+    "round": 14,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.588
+  },
+  {
+    "round": 14,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.124
+  },
+  {
+    "round": 14,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 42.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.13
+  },
+  {
+    "round": 14,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 5.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.6
+  },
+  {
+    "round": 14,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 41.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.943
+  },
+  {
+    "round": 14,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 40.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.187
+  },
+  {
+    "round": 14,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.28
+  },
+  {
+    "round": 14,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.148
+  },
+  {
+    "round": 14,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.884
+  },
+  {
+    "round": 14,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.416
+  },
+  {
+    "round": 14,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.141
+  },
+  {
+    "round": 14,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 45.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.005
+  },
+  {
+    "round": 14,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.601
+  },
+  {
+    "round": 14,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 43.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.58
+  },
+  {
+    "round": 14,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.734
+  },
+  {
+    "round": 14,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 51.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.623
+  },
+  {
+    "round": 14,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.512
+  },
+  {
+    "round": 14,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 21.328
+  },
+  {
+    "round": 14,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 37.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.545
+  },
+  {
+    "round": 14,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.219
+  },
+  {
+    "round": 14,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.274
+  },
+  {
+    "round": 15,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 19.763
+  },
+  {
+    "round": 15,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 17.926
+  },
+  {
+    "round": 15,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.381
+  },
+  {
+    "round": 15,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 17.902
+  },
+  {
+    "round": 15,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.59
+  },
+  {
+    "round": 15,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 51.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 17.635
+  },
+  {
+    "round": 15,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 3,
+    "lap": 53.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 21.362
+  },
+  {
+    "round": 15,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.715
+  },
+  {
+    "round": 15,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.785
+  },
+  {
+    "round": 15,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 60.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 17.554
+  },
+  {
+    "round": 15,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 18.004
+  },
+  {
+    "round": 15,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 17.695
+  },
+  {
+    "round": 15,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 3,
+    "lap": 65.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 18.064
+  },
+  {
+    "round": 15,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 19.177
+  },
+  {
+    "round": 15,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.392
+  },
+  {
+    "round": 15,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 18.549
+  },
+  {
+    "round": 15,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 17.719
+  },
+  {
+    "round": 15,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.017
+  },
+  {
+    "round": 15,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.557
+  },
+  {
+    "round": 15,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 22.002
+  },
+  {
+    "round": 15,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 52.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.533
+  },
+  {
+    "round": 15,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.149
+  },
+  {
+    "round": 15,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 52.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 15,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.069
+  },
+  {
+    "round": 15,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 22.601
+  },
+  {
+    "round": 15,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 52.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.121
+  },
+  {
+    "round": 15,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.507
+  },
+  {
+    "round": 15,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 18.76
+  },
+  {
+    "round": 15,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 18.74
+  },
+  {
+    "round": 15,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 17.343
+  },
+  {
+    "round": 15,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.729
+  },
+  {
+    "round": 15,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 29.625
+  },
+  {
+    "round": 15,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 51.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 30.299
+  },
+  {
+    "round": 15,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 4,
+    "lap": 65.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 18.071
+  },
+  {
+    "round": 15,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 17.677
+  },
+  {
+    "round": 15,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 52.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 17.692
+  },
+  {
+    "round": 15,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 18.323
+  },
+  {
+    "round": 15,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 18.403
+  },
+  {
+    "round": 15,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 18.747
+  },
+  {
+    "round": 15,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 53.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 18.268
+  },
+  {
+    "round": 16,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 41.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.836
+  },
+  {
+    "round": 16,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.205
+  },
+  {
+    "round": 16,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 24.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 16,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.992
+  },
+  {
+    "round": 16,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.171
+  },
+  {
+    "round": 16,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 26.08
+  },
+  {
+    "round": 16,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.075
+  },
+  {
+    "round": 16,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 49.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 24.962
+  },
+  {
+    "round": 16,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.227
+  },
+  {
+    "round": 16,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 38.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.0
+  },
+  {
+    "round": 16,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 9.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.11
+  },
+  {
+    "round": 16,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.251
+  },
+  {
+    "round": 16,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 27.454
+  },
+  {
+    "round": 16,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 51.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 30.667
+  },
+  {
+    "round": 16,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 45.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.453
+  },
+  {
+    "round": 16,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.063
+  },
+  {
+    "round": 16,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.735
+  },
+  {
+    "round": 16,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 49.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 38.527
+  },
+  {
+    "round": 16,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.323
+  },
+  {
+    "round": 16,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.37
+  },
+  {
+    "round": 17,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.75
+  },
+  {
+    "round": 17,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.61
+  },
+  {
+    "round": 17,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.681
+  },
+  {
+    "round": 17,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.658
+  },
+  {
+    "round": 17,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.235
+  },
+  {
+    "round": 17,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.793
+  },
+  {
+    "round": 17,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.145
+  },
+  {
+    "round": 17,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 35.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.667
+  },
+  {
+    "round": 17,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.357
+  },
+  {
+    "round": 17,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.056
+  },
+  {
+    "round": 17,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.015
+  },
+  {
+    "round": 17,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.138
+  },
+  {
+    "round": 17,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.587
+  },
+  {
+    "round": 17,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.934
+  },
+  {
+    "round": 17,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.738
+  },
+  {
+    "round": 17,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 2.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.837
+  },
+  {
+    "round": 17,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 39.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 19.911
+  },
+  {
+    "round": 17,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.498
+  },
+  {
+    "round": 17,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.786
+  },
+  {
+    "round": 17,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 38.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.264
+  },
+  {
+    "round": 17,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.28
+  },
+  {
+    "round": 18,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 42.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 25.735
+  },
+  {
+    "round": 18,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.664
+  },
+  {
+    "round": 18,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.719
+  },
+  {
+    "round": 18,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.098
+  },
+  {
+    "round": 18,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 32.903
+  },
+  {
+    "round": 18,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.956
+  },
+  {
+    "round": 18,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.588
+  },
+  {
+    "round": 18,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 51.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 25.139
+  },
+  {
+    "round": 18,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 23.822
+  },
+  {
+    "round": 18,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.718
+  },
+  {
+    "round": 18,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 23.384
+  },
+  {
+    "round": 18,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 24.032
+  },
+  {
+    "round": 18,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 44.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 31.912
+  },
+  {
+    "round": 18,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 48.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.183
+  },
+  {
+    "round": 18,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.712
+  },
+  {
+    "round": 18,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.207
+  },
+  {
+    "round": 18,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 25.159
+  },
+  {
+    "round": 18,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 26.679
+  },
+  {
+    "round": 18,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.994
+  },
+  {
+    "round": 18,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 50.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.03
+  },
+  {
+    "round": 18,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 38.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.868
+  },
+  {
+    "round": 18,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.499
+  },
+  {
+    "round": 18,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 24.07
+  },
+  {
+    "round": 19,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.767
+  },
+  {
+    "round": 19,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.233
+  },
+  {
+    "round": 19,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.934
+  },
+  {
+    "round": 19,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.914
+  },
+  {
+    "round": 19,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.712
+  },
+  {
+    "round": 19,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.614
+  },
+  {
+    "round": 19,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.973
+  },
+  {
+    "round": 19,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.785
+  },
+  {
+    "round": 19,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 26.515
+  },
+  {
+    "round": 19,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 23.468
+  },
+  {
+    "round": 19,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.952
+  },
+  {
+    "round": 19,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.754
+  },
+  {
+    "round": 19,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.424
+  },
+  {
+    "round": 19,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.643
+  },
+  {
+    "round": 19,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.515
+  },
+  {
+    "round": 19,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.088
+  },
+  {
+    "round": 19,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.46
+  },
+  {
+    "round": 19,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.465
+  },
+  {
+    "round": 19,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.216
+  },
+  {
+    "round": 19,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.162
+  },
+  {
+    "round": 19,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.721
+  },
+  {
+    "round": 20,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 41.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 22.039
+  },
+  {
+    "round": 20,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.868
+  },
+  {
+    "round": 20,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 34.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 20,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.453
+  },
+  {
+    "round": 20,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 24.554
+  },
+  {
+    "round": 20,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.651
+  },
+  {
+    "round": 20,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.189
+  },
+  {
+    "round": 20,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.288
+  },
+  {
+    "round": 20,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 48.0,
+    "compound_from": "HARD",
+    "compound_to": "SOFT",
+    "duration_sec": 22.811
+  },
+  {
+    "round": 20,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 33.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.776
+  },
+  {
+    "round": 20,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 34.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.293
+  },
+  {
+    "round": 20,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 33.394
+  },
+  {
+    "round": 20,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.398
+  },
+  {
+    "round": 20,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "SOFT",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 20,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 34.171
+  },
+  {
+    "round": 20,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 5.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 20,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 31.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.394
+  },
+  {
+    "round": 20,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 34.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.528
+  },
+  {
+    "round": 20,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.095
+  },
+  {
+    "round": 20,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.191
+  },
+  {
+    "round": 20,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.205
+  },
+  {
+    "round": 20,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.418
+  },
+  {
+    "round": 20,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.453
+  },
+  {
+    "round": 20,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.517
+  },
+  {
+    "round": 20,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 30.423
+  },
+  {
+    "round": 20,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 56.0,
+    "compound_from": "SOFT",
+    "compound_to": "SOFT",
+    "duration_sec": 17.885
+  },
+  {
+    "round": 20,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 26.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.925
+  },
+  {
+    "round": 20,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 43.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.623
+  },
+  {
+    "round": 20,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 31.722
+  },
+  {
+    "round": 20,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.73
+  },
+  {
+    "round": 21,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 35.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.047
+  },
+  {
+    "round": 21,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.15
+  },
+  {
+    "round": 21,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.02
+  },
+  {
+    "round": 21,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 46.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.568
+  },
+  {
+    "round": 21,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.41
+  },
+  {
+    "round": 21,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.421
+  },
+  {
+    "round": 21,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.645
+  },
+  {
+    "round": 21,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.603
+  },
+  {
+    "round": 21,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.732
+  },
+  {
+    "round": 21,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 43.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.141
+  },
+  {
+    "round": 21,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.498
+  },
+  {
+    "round": 21,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 39.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.618
+  },
+  {
+    "round": 21,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.781
+  },
+  {
+    "round": 21,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.08
+  },
+  {
+    "round": 21,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 40.175
+  },
+  {
+    "round": 21,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 14.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.341
+  },
+  {
+    "round": 21,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 3,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.917
+  },
+  {
+    "round": 21,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 4,
+    "lap": 37.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 21,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 36.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 22.967
+  },
+  {
+    "round": 21,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.822
+  },
+  {
+    "round": 21,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.454
+  },
+  {
+    "round": 21,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 50.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.248
+  },
+  {
+    "round": 21,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.05
+  },
+  {
+    "round": 21,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 24.129
+  },
+  {
+    "round": 21,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 38.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 34.745
+  },
+  {
+    "round": 21,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 51.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.142
+  },
+  {
+    "round": 21,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 34.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.317
+  },
+  {
+    "round": 21,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 48.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.97
+  },
+  {
+    "round": 21,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 25.935
+  },
+  {
+    "round": 21,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 38.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.323
+  },
+  {
+    "round": 21,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.841
+  },
+  {
+    "round": 21,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 54.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.135
+  },
+  {
+    "round": 21,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.04
+  },
+  {
+    "round": 21,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 34.314
+  },
+  {
+    "round": 21,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 47.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 33.904
+  },
+  {
+    "round": 21,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.286
+  },
+  {
+    "round": 21,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 34.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.03
+  },
+  {
+    "round": 21,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 3,
+    "lap": 54.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 23.49
+  },
+  {
+    "round": 22,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 23.368
+  },
+  {
+    "round": 22,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.136
+  },
+  {
+    "round": 22,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 3,
+    "lap": 34.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.424
+  },
+  {
+    "round": 22,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 4,
+    "lap": 35.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 22,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.036
+  },
+  {
+    "round": 22,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 22.109
+  },
+  {
+    "round": 22,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.564
+  },
+  {
+    "round": 22,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 33.223
+  },
+  {
+    "round": 22,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 2.0,
+    "compound_from": "MEDIUM",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 22,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.848
+  },
+  {
+    "round": 22,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.847
+  },
+  {
+    "round": 22,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 20.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.514
+  },
+  {
+    "round": 22,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 29.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.622
+  },
+  {
+    "round": 22,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 30.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.367
+  },
+  {
+    "round": 22,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 2.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 32.818
+  },
+  {
+    "round": 22,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 28.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.275
+  },
+  {
+    "round": 22,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.353
+  },
+  {
+    "round": 22,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.112
+  },
+  {
+    "round": 22,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 27.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.501
+  },
+  {
+    "round": 22,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.396
+  },
+  {
+    "round": 22,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 17.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 20.872
+  },
+  {
+    "round": 22,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 22.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.163
+  },
+  {
+    "round": 22,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 1.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.312
+  },
+  {
+    "round": 22,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 27.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 20.82
+  },
+  {
+    "round": 22,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.719
+  },
+  {
+    "round": 23,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.906
+  },
+  {
+    "round": 23,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.325
+  },
+  {
+    "round": 23,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.375
+  },
+  {
+    "round": 23,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.982
+  },
+  {
+    "round": 23,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 31.672
+  },
+  {
+    "round": 23,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.502
+  },
+  {
+    "round": 23,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.844
+  },
+  {
+    "round": 23,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 45.176
+  },
+  {
+    "round": 23,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 37.339
+  },
+  {
+    "round": 23,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 4,
+    "lap": 41.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 23,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.391
+  },
+  {
+    "round": 23,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 28.15
+  },
+  {
+    "round": 23,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.438
+  },
+  {
+    "round": 23,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.1
+  },
+  {
+    "round": 23,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 31.292
+  },
+  {
+    "round": 23,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.684
+  },
+  {
+    "round": 23,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.953
+  },
+  {
+    "round": 23,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 27.898
+  },
+  {
+    "round": 23,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 3,
+    "lap": 55.0,
+    "compound_from": "HARD",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 23,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "SOFT",
+    "compound_to": "MEDIUM",
+    "duration_sec": 31.984
+  },
+  {
+    "round": 23,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.452
+  },
+  {
+    "round": 23,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.969
+  },
+  {
+    "round": 23,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 27.985
+  },
+  {
+    "round": 23,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 30.359
+  },
+  {
+    "round": 23,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.9
+  },
+  {
+    "round": 23,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 25.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 27.953
+  },
+  {
+    "round": 23,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 44.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.25
+  },
+  {
+    "round": 23,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 34.125
+  },
+  {
+    "round": 23,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 2,
+    "lap": 9.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 34.672
+  },
+  {
+    "round": 23,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 3,
+    "lap": 34.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 30.485
+  },
+  {
+    "round": 23,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.112
+  },
+  {
+    "round": 23,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 27.89
+  },
+  {
+    "round": 23,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 33.25
+  },
+  {
+    "round": 23,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 29.022
+  },
+  {
+    "round": 23,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.219
+  },
+  {
+    "round": 23,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.173
+  },
+  {
+    "round": 23,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.156
+  },
+  {
+    "round": 23,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 2,
+    "lap": 24.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 28.094
+  },
+  {
+    "round": 23,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 3,
+    "lap": 49.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "SOFT",
+    "duration_sec": 35.547
+  },
+  {
+    "round": 23,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 4,
+    "lap": 55.0,
+    "compound_from": "SOFT",
+    "compound_to": null,
+    "duration_sec": null
+  },
+  {
+    "round": 23,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.141
+  },
+  {
+    "round": 23,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.184
+  },
+  {
+    "round": 23,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "MEDIUM",
+    "duration_sec": 29.906
+  },
+  {
+    "round": 23,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 2,
+    "lap": 32.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.202
+  },
+  {
+    "round": 24,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.608
+  },
+  {
+    "round": 24,
+    "driver": "ALB",
+    "team": "Williams",
+    "stop_number": 2,
+    "lap": 33.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.612
+  },
+  {
+    "round": 24,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 23.358
+  },
+  {
+    "round": 24,
+    "driver": "ANT",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.839
+  },
+  {
+    "round": 24,
+    "driver": "BEA",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.194
+  },
+  {
+    "round": 24,
+    "driver": "BOR",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.035
+  },
+  {
+    "round": 24,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 15.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.925
+  },
+  {
+    "round": 24,
+    "driver": "COL",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.897
+  },
+  {
+    "round": 24,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 1,
+    "lap": 13.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.557
+  },
+  {
+    "round": 24,
+    "driver": "GAS",
+    "team": "Alpine",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 22.243
+  },
+  {
+    "round": 24,
+    "driver": "HAD",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.923
+  },
+  {
+    "round": 24,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 8.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.625
+  },
+  {
+    "round": 24,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 31.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.456
+  },
+  {
+    "round": 24,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 1,
+    "lap": 7.0,
+    "compound_from": "SOFT",
+    "compound_to": "HARD",
+    "duration_sec": 21.548
+  },
+  {
+    "round": 24,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "stop_number": 2,
+    "lap": 42.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.498
+  },
+  {
+    "round": 24,
+    "driver": "LAW",
+    "team": "Racing Bulls",
+    "stop_number": 1,
+    "lap": 21.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 28.363
+  },
+  {
+    "round": 24,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.759
+  },
+  {
+    "round": 24,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "stop_number": 2,
+    "lap": 39.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.01
+  },
+  {
+    "round": 24,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 16.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.202
+  },
+  {
+    "round": 24,
+    "driver": "NOR",
+    "team": "McLaren",
+    "stop_number": 2,
+    "lap": 40.0,
+    "compound_from": "HARD",
+    "compound_to": "HARD",
+    "duration_sec": 21.439
+  },
+  {
+    "round": 24,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "stop_number": 1,
+    "lap": 19.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.288
+  },
+  {
+    "round": 24,
+    "driver": "PIA",
+    "team": "McLaren",
+    "stop_number": 1,
+    "lap": 41.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.606
+  },
+  {
+    "round": 24,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "stop_number": 1,
+    "lap": 14.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 22.021
+  },
+  {
+    "round": 24,
+    "driver": "SAI",
+    "team": "Williams",
+    "stop_number": 1,
+    "lap": 18.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.665
+  },
+  {
+    "round": 24,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "stop_number": 1,
+    "lap": 42.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 21.562
+  },
+  {
+    "round": 24,
+    "driver": "TSU",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 32.0,
+    "compound_from": "HARD",
+    "compound_to": "MEDIUM",
+    "duration_sec": 26.934
+  },
+  {
+    "round": 24,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "stop_number": 1,
+    "lap": 23.0,
+    "compound_from": "MEDIUM",
+    "compound_to": "HARD",
+    "duration_sec": 21.684
+  }
+]

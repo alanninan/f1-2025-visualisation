@@ -1,0 +1,100 @@
+/* ── Design tokens ────────────────────────────────────────────────────────── */
+:root {
+  /* Fonts */
+  --font-display:   'Barlow Condensed', system-ui, sans-serif;
+  --font-body:      'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-editorial: 'Playfair Display', Georgia, serif;
+
+  /* Backgrounds — near-black charcoal */
+  --bg-primary:   #0b0b0d;
+  --bg-secondary: #111114;
+  --bg-tertiary:  #18181c;
+
+  /* Borders — white at low opacity */
+  --border:       rgba(255,255,255,0.07);
+  --border-hover: rgba(255,255,255,0.16);
+
+  /* Text */
+  --text-primary:   #f2f0ed;
+  --text-secondary: #a8a29e;
+  --text-muted:     #57534e;
+
+  /* F1 red */
+  --accent:       #e10600;
+  --accent-dim:   rgba(225,6,0,0.08);
+  --accent-hover: #ff1a15;
+
+  /* Charts — faint lines, muted axes */
+  --grid-line:  rgba(255,255,255,0.04);
+  --axis-color: #57534e;
+
+  /* Semantic */
+  --positive: #22c55e;
+  --negative: #ef4444;
+  --neutral:  #57534e;
+
+  /* Podium */
+  --gold:   #d97706;
+  --silver: #a1a1aa;
+  --bronze: #b45309;
+
+  /* Surfaces */
+  --card-radius: 0px;
+  --card-shadow: none;
+  --card-border: 1px solid rgba(255,255,255,0.07);
+
+  /* Timing */
+  --transition-fast:   120ms cubic-bezier(.4,0,.2,1);
+  --transition-normal: 280ms cubic-bezier(.4,0,.2,1);
+  --transition-slow:   480ms cubic-bezier(.4,0,.2,1);
+}
+
+/* ── Reset ───────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+select { font-family: var(--font-body); }
+
+svg { display: block; overflow: visible; }
+
+/* ── Number formatting ───────────────────────────────────────────────────── */
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* ── Page layout ─────────────────────────────────────────────────────────── */
+.page-content {
+  padding-top: 50px; /* navbar height */
+  min-height: 100vh;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
