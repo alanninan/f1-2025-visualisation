@@ -331,8 +331,6 @@ const pitStopsRace = $derived(store.pitStops.filter(p => p.round === selectedRou
       {:else if store.lapTimesReady}
         <TyreDegradation
           laps={store.lapTimes}
-          drivers={raceResults.map(r => r.driver)}
-          driverColors={driverColorMap}
           round={selectedRound}
           height={360}
         />

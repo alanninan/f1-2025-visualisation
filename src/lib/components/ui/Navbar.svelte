@@ -1,17 +1,17 @@
 <script lang="ts">
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
 
   const links = [
-    { href: '/',             label: 'Overview' },
-    { href: '/drivers',      label: 'Drivers' },
-    { href: '/teams',        label: 'Teams' },
-    { href: '/races',        label: 'Races' },
-    { href: '/compare',      label: 'Compare' },
+    { href: '/',        label: 'Overview' },
+    { href: '/drivers', label: 'Drivers' },
+    { href: '/teams',   label: 'Teams' },
+    { href: '/races',   label: 'Races' },
+    { href: '/compare', label: 'Compare' },
   ];
 
   function isActive(href: string): boolean {
-    if (href === '/') return $page.url.pathname === '/';
-    return $page.url.pathname.startsWith(href);
+    if (href === '/') return page.url.pathname === '/';
+    return page.url.pathname.startsWith(href);
   }
 </script>
 
